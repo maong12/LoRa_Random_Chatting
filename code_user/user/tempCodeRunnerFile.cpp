@@ -1,0 +1,1 @@
+int L3_msg_isEndChat(const char * original
